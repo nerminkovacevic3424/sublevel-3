@@ -1,0 +1,28 @@
+loaded PerthNet (Implicit) at step 250,000
+part 1 ['ana', 'boy', 'echo', 'emil', 'emil_tape', 'hale', 'ilse', 'ilse_tape', 'listener', 'many', 'medic', 'soldier', 'tom'] 81
+cut is unclear, recorded: Down. |  Calm down.
+CHECK echo_f7e44610 0.42 | I'm coming. You always came for me. I'm coming to get you. |  I'm coming! Where's he from? I'm coming to get you!
+CHECK echo_369f43c7 0.56 | How badly are you hurt? Tom, can you walk? |  About the events, Tom, can you walk?
+cut is unclear, recorded: Listen. |  So listen.
+cut is unclear, recorded: down. |  Calm down.
+CHECK echo_40394660 0.57 | The power's gone. It won't go back up. I can't get back up, Tom! |  The power's gone. You're at the back hill. I can't keep my catch on.
+CHECK echo_b368ee3f 0.3 | How do you know the power is out up here? |  How do you know the heart's out of here?
+CHECK echo_ecd7cde0 0.8 | Tom. What did we use to call the old dog? |  Time, what to be used to coming from time.
+CHECK echo_980a4548 0.38 | It's freezing. You told Mom you were fixing pumps. What is this place? |  It's freezing. You turn around and we're fixing plants. What is this place?
+CHECK echo_1c649fbf 0.38 | What is it? Tom, what does it open? |  What is it? John, what is it?
+CHECK echo_47c80255 0.31 | What was the dog called? Tom. Tell me what the dog was called. |  What was the drug court? Tell me what the drug was called.
+cut is unclear, recorded: I'm scared. |  And I'm scared.
+CHECK ilse_tape_d03c5059 0.33 | Harrow, nineteen eighty-seven. The microphone is going down. |  Harrow, 1987. The microphone is going down.
+CHECK emil_tape_bb602b6d 0.5 | Hello, hole! Anybody home? |  Hello, Hall. Anybody, Hall?
+CHECK echo_23f88012 1.0 | It's done. |  It's done! It's done!
+CHECK emil_140b9140 0.6 | Tomas! Hold your brother's hand! |  Thomas, hold your brothers in!
+CHECK boy_736fb5b5 3.0 | Danny. |  Thanks for watching!
+CHECK many_8588bbdc 2.0 | Danny. |  Damn it!
+CHECK ilse_d78b15a1 1.0 | Fourteen. Twelve. Nine. |  14, 12, 9.
+CHECK ilse_cdbcc05b 1.0 | Three. Seventeen. One. |  3, 17, 1.
+cut is unclear, recorded: The door |  and the door.
+cut is unclear, recorded: is locked. |  door is locked.
+CHECK ilse_21736853 0.67 | He's stopped counting. |  Please stop counting.
+CHECK echo_1a569457 2.0 | Danny. Over here. |  Thank you very much. We'll be here.
+CHECK echo_d447953a 0.75 | Don't leave me here. |  Give it up! Don't leave me here!
+part 1 done 81 lines 1944 s

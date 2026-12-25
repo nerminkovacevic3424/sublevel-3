@@ -1,0 +1,1 @@
+1|steel_frame_shelves_02/steel_frame_shelves_02.gltf|0|y|(0.00, 0.00, 0.00)||||RGBA(1.000, 1.000, 1.000, 1.000)|0.8

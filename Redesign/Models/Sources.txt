@@ -1,0 +1,58 @@
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+Source files from Objaverse. The delivery truck and watch are for evaluation only.
+
+First Person arms by DJMaesen (@bumstrum)
+https://sketchfab.com/3d-models/first-person-arms-e3c42c05b22944e5839deb8e003f0987
+
+Free - Biomechanical Mutant by GAME-READY STUDIOS (@Game-Ready)
+https://sketchfab.com/3d-models/free-biomechanical-mutant-bdb9c9cfcf9c4a5eafec9f58b170bf98
+
+Truck (old one) by Alt (@whisper.alt)
+https://sketchfab.com/3d-models/truck-old-one-3c15fa1056164a539dbc3332933d52c3
+
+Russian GP-5 Gas Mask - (Filter Damaged) by MattMakesSwords (@frankthefish)
+https://sketchfab.com/3d-models/russian-gp-5-gas-mask-filter-damaged-a4cea22eddbf4e3fa7dd8d622642e635
+
+PBR Tactical Helmet by Simon Coenen (@simoncoenen)
+https://sketchfab.com/3d-models/pbr-tactical-helmet-ad5de2de22af429cbcaf2a96e3520b80
+
+EOTech XPS2-1 holographic scope by 3DGunsmith
+https://sketchfab.com/3d-models/eotech-xps2-1-holographic-scope-85bafd78f4ca4b8c85d8cc63637cd37d
+
+Makarov by wallon (@realwallon)
+https://sketchfab.com/3d-models/makarov-73624f76346d49d8a5fa9829b44092b3
+
+Burned-out Cars by Renafox (@kryik1023)
+https://sketchfab.com/3d-models/burned-out-cars-701066df6b914fd08318524c7ccd96a7
+
+Digital Watch by SpatialNeglect (@jeandiz)
+https://sketchfab.com/3d-models/digital-watch-fbad4cb705104df9b60cab174680707a
+
+
+ADDITIONAL MODELS   /   RESCUE EDITION
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Acquired from the Objaverse collection. Meshes, materials and scale adapted for Unity.
+
+First Person arms by DJMaesen (@bumstrum)
+https://sketchfab.com/3d-models/first-person-arms-e3c42c05b22944e5839deb8e003f0987
+
+Free - Biomechanical Mutant by GAME-READY STUDIOS (@Game-Ready)
+https://sketchfab.com/3d-models/free-biomechanical-mutant-bdb9c9cfcf9c4a5eafec9f58b170bf98
+
+Russian GP-5 Gas Mask - (Filter Damaged) by MattMakesSwords (@frankthefish)
+https://sketchfab.com/3d-models/russian-gp-5-gas-mask-filter-damaged-a4cea22eddbf4e3fa7dd8d622642e635
+
+PBR Tactical Helmet by Simon Coenen (@simoncoenen)
+https://sketchfab.com/3d-models/pbr-tactical-helmet-ad5de2de22af429cbcaf2a96e3520b80
+
+EOTech XPS2-1 holographic scope by 3DGunsmith
+https://sketchfab.com/3d-models/eotech-xps2-1-holographic-scope-85bafd78f4ca4b8c85d8cc63637cd37d
+
+Makarov by wallon (@realwallon)
+https://sketchfab.com/3d-models/makarov-73624f76346d49d8a5fa9829b44092b3
+
+Burned-out Cars by Renafox (@kryik1023)
+https://sketchfab.com/3d-models/burned-out-cars-701066df6b914fd08318524c7ccd96a7
+
+The arms and pistol were fitted to the player animation rig. The optic has a new reticle. The two cars were separated and fitted to the mine yard. Headgear follows the existing enemy skeletons. The specimen has new skeletal weights and animation made in Blender.

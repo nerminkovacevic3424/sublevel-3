@@ -1,0 +1,9 @@
+loaded PerthNet (Implicit) at step 250,000
+CHECK core_3061b206 1.0 | Seventeen. |  17.
+part 0 55 lines 907 s
+dan err 0.013 spread 6.1 pitch 217
+tom err 0.000 spread 8.0 pitch 143
+core err 0.200 spread 7.2 pitch 163
+narrator err 0.053 spread 7.4 pitch 131
+army err 0.021 spread 6.5 pitch 152
+hale err 0.039 spread 6.9 pitch 173

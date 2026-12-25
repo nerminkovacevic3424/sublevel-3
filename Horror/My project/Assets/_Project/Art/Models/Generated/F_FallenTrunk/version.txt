@@ -1,0 +1,1 @@
+1|dead_quiver_trunk/dead_quiver_trunk.gltf|0|y|(0.00, 0.00, 0.00)||||RGBA(1.000, 1.000, 1.000, 1.000)|0.8

@@ -1,0 +1,24 @@
+check p226 {'england': 0.78, 'canada': 0.15, 'us': 0.05}
+check p227 {'england': 0.98, 'australia': 0.01, 'us': 0.0}
+check p259 {'england': 0.98, 'australia': 0.01, 'us': 0.0}
+check p274 {'england': 0.98, 'australia': 0.01, 'canada': 0.0}
+3752 spread 5.6 pitch 117 11s {'canada': 0.58, 'us': 0.41, 'australia': 0.0}
+251 spread 5.6 pitch 171 16s {'us': 0.57, 'canada': 0.39, 'england': 0.02}
+7976 spread 5.2 pitch 237 17s {'canada': 0.48, 'us': 0.41, 'australia': 0.11}
+6930 spread 5.2 pitch 147 9s {'us': 0.69, 'canada': 0.3, 'australia': 0.01}
+908 spread 4.9 pitch 108 41s {'canada': 0.67, 'us': 0.32, 'england': 0.0}
+5694 spread 4.6 pitch 138 28s {'canada': 0.53, 'us': 0.46, 'australia': 0.01}
+7127 spread 4.6 pitch 133 19s {'canada': 0.79, 'us': 0.21, 'england': 0.0}
+2428 spread 4.5 pitch 131 17s {'us': 0.53, 'canada': 0.33, 'england': 0.07}
+174 spread 4.5 pitch 138 25s {'canada': 0.72, 'us': 0.27, 'australia': 0.0}
+1272 spread 4.3 pitch 117 18s {'us': 0.4, 'canada': 0.25, 'australia': 0.19}
+260 spread 4.2 pitch 170 15s {'us': 0.45, 'canada': 0.45, 'australia': 0.07}
+2902 spread 4.2 pitch 139 20s {'canada': 0.65, 'us': 0.31, 'england': 0.02}
+2803 spread 4.0 pitch 107 18s {'canada': 0.8, 'us': 0.19, 'england': 0.01}
+5639 spread 3.8 pitch 138 17s {'us': 0.48, 'canada': 0.38, 'england': 0.09}
+1089 spread 3.6 pitch 111 22s {'canada': 0.63, 'us': 0.33, 'england': 0.02}
+1320 spread 3.6 pitch 117 37s {'canada': 0.68, 'us': 0.29, 'australia': 0.02}
+2086 spread 3.6 pitch 129 11s {'canada': 0.66, 'us': 0.17, 'england': 0.17}
+6295 spread 3.5 pitch 115 26s {'us': 0.51, 'canada': 0.48, 'australia': 0.01}
+5536 spread 3.3 pitch 112 30s {'canada': 0.79, 'us': 0.2, 'england': 0.0}
+8297 spread 2.8 pitch 117 17s {'canada': 0.78, 'us': 0.2, 'england': 0.01}

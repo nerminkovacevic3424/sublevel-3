@@ -1,0 +1,15 @@
+MUT 30s flesh 1131 balls, 129690 tris -> 15925
+MUT 75s joined 44087 verts 81072 tris
+01:16.141  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+MUT 94s baked DIFFUSE
+MUT 118s baked ROUGHNESS
+MUT 127s baked AO
+MUT 131s baked EMIT
+MUT 141s baked NORMAL
+MUT 146s done
+MAT 00:05.922  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+BOUNDS <Vector (-1.3540, -0.5029, -0.0000)> <Vector (1.2907, 0.5206, 1.8653)>
+
+real	2m45.703s
+user	0m0.478s
+sys	0m0.634s

@@ -1,0 +1,27 @@
+loaded PerthNet (Implicit) at step 250,000
+part 0 ['army', 'boytom', 'dan', 'interviewer', 'krall', 'letter', 'marko', 'miner_tape', 'peter', 'peter_tape', 'tomclear'] 83
+CHECK dan_dde0cb05 0.27 | That's my name. It says nineteen eighty-seven. I was four. |  That's my name. It says 1987. I was four.
+CHECK dan_513bf81b 0.27 | Every morning for eleven years I thought I had been lucky to get this job. |  Every morning for 11 years, I thought I'd be lucky to get this job.
+CHECK krall_6142db8a 1.0 | Fourteen. Fifteen. |  14, 15.
+CHECK krall_ab5427db 1.0 | Sixteen. |  60.
+CHECK krall_0136f014 1.0 | Seventeen. |  70.
+CHECK dan_2f8fc5bd 0.33 | Varga, D. Admitted... |  Blogger, D, admitted.
+CHECK dan_af28f02e 1.0 | It's done. |  It's done! It's done!
+CHECK boytom_bc8d344b 0.5 | I've got him, Dad. |  You got it, Dad!
+CHECK krall_142c1dbe 1.0 | Fourteen. Fifteen. Sixteen. |  14, 15, 16.
+CHECK krall_262e45b8 0.33 | Bed's made. If you want it. |  That's me, if you want it.
+CHECK dan_806917fe 111.5 | Tom? Tom... |  Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah,
+CHECK dan_9a726787 0.33 | Danny, it's Tom. |  Donnie, it's Tom.
+CHECK krall_967adf76 1.0 | Fifteen. Sixteen. |  15. 16.
+CHECK krall_49a3d947 1.0 | One. |  What?
+CHECK krall_c1c990e9 2.0 | Two. |  Thank you.
+CHECK krall_1eaa172d 1.0 | Five. |  5.
+CHECK krall_52f4f29b 1.0 | Six. |  6.
+CHECK krall_85c2224d 1.0 | Nine. |  Knowing.
+CHECK krall_46a4ccf2 1.0 | Ten. |  Mmm.
+CHECK krall_ec21a7de 1.0 | Eleven. |  One.
+CHECK krall_18b994e2 1.0 | Twelve. |  12.
+CHECK krall_40da26f4 1.0 | Thirteen. |  13.
+CHECK krall_b54deb09 1.0 | Fourteen. |  14.
+CHECK krall_8b7bf258 1.0 | Fifteen. |  15.
+part 0 done 83 lines 1912 s

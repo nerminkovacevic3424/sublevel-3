@@ -1,0 +1,35 @@
+D:\HorrorShooter\Tools\Core\core.py:10: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']
+CORE veins from 97 places
+CORE Core_Steel 10316 verts 20400 tris
+CORE Core_Rust 9986 verts 19584 tris
+CORE Core_Dark 1056 verts 2016 tris
+CORE Core_Flesh 16088 verts 32172 tris
+CORE Core_Vein 11710 verts 22796 tris
+CORE Core_Cable 2244 verts 4420 tris
+INFO Draco is available, use library at D:\HorrorShooter\Tools\Blender\blender-5.2.6-windows-x64\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\HorrorShooter\Tools\Blender\blender-5.2.6-windows-x64\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+12:32:03 | INFO: Starting glTF 2.0 export
+12:32:03 | INFO: Extracting primitive: Cable
+12:32:03 | INFO: Primitives created: 1
+12:32:03 | INFO: Extracting primitive: Dark
+12:32:03 | INFO: Primitives created: 1
+12:32:03 | INFO: Extracting primitive: Flesh
+12:32:03 | INFO: Primitives created: 1
+12:32:03 | INFO: Extracting primitive: Rust
+12:32:03 | INFO: Primitives created: 1
+12:32:03 | INFO: Extracting primitive: Steel
+12:32:03 | INFO: Primitives created: 1
+12:32:03 | INFO: Extracting primitive: Vein
+12:32:03 | INFO: Primitives created: 1
+12:32:03 | INFO: Finished glTF 2.0 export in 0.20116782188415527 s
+D:\HorrorShooter\Tools\Core\core.py:190: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sc.render.resolution_x, sc.render.resolution_y = 760, 620; w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (.05, .055, .06, 1); sc.view_settings.view_transform = 'AgX'
+00:06.797  render           | Saved: 'D:\HorrorShooter\Tools\Core\Out\core_front.png'
+00:09.297  render           | Saved: 'D:\HorrorShooter\Tools\Core\Out\core_side.png'
+00:13.672  render           | Saved: 'D:\HorrorShooter\Tools\Core\Out\core_close.png'
+
+CORE done
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:37:47)
+
+Blender quit

@@ -1,0 +1,25 @@
+The recordings directly in Source are CC0 (public domain, no credit required), from OpenGameArt.org:
+- Pistol, Revolver, Shotgun, Smg *_Close / *_Far: The Free Firearm Sound Library, by Ben Jaszczak, Brian Nelson,
+  Kevin Heras and Matthew Nanney - opengameart.org/content/the-free-firearm-sound-library
+- Rifle_Reload, Handgun_Reload_A, Shotgun_Cock: SpringySpringo - opengameart.org/content/gun-reload-sounds
+- Clip_Load_*, Single_Bullet: BMacZero - opengameart.org/content/gun-reload-sound-effects
+- Handgun_Reload_B: zer0_sol - opengameart.org/content/handgun-reload-sound-effect
+- Shell_*: opengameart.org/content/shotgun-reload-sound-effects
+- metal_*, wood_*, lock_*: rubberduck - opengameart.org/content/100-cc0-metal-and-wood-sfx
+The files in Weapons are mixed from these by Editor/WeaponSounds.cs.
+
+Source/Horror (mixed into Horror/ by Editor/HorrorSounds.cs):
+- Monster_*, Zombie_*, Scream_Male_*, Breath_Scared_*, Bonecrack_*, Gate_Open_*: Horror Sound Effects Library by Little Robot Sound Factory,
+  www.littlerobotsoundfactory.com, CC BY 3.0 (CREDIT REQUIRED, it is in the game's credits) - opengameart.org/content/horror-sound-effects-library
+- beastA_*, beastB_*: Ogrebane, CC0 - opengameart.org/content/monster-sound-effects-pack and /monster-sound-effects-2
+- breath*, snore*, slime_*, burble_*, scream_*, bug_*, eat_*: rubberduck, CC0 - opengameart.org/content/80-cc0-creature-sfx and /80-cc0-creture-sfx-2
+- Hit_*: psychhead_, CC0 - opengameart.org/content/horror-hit-soundpack-1
+
+Doors/ and UI/ (mixed by D:/HorrorShooter/Tools/Sounds/mix.py), all CC0:
+- numbered files: Joseph Sardin - bigsoundbank.com (doors, lift, shutters, gates, switches)
+- qubodup-Door*, metal_*: qubodup - opengameart.org/content/door-open-door-close-set and /metal-interactions
+- DoorLock, UnlockDoor, LockedDoorHandleJiggle: Cough-E - opengameart.org/content/door-lock-sounds
+- old_elevator_door: sinny - opengameart.org/content/old-elevator-door
+- lightclunk*, mechanical*: BMacZero - opengameart.org/content/mechanical-sounds
+
+Audio/Voice dan_10e39acb, dan_830e5cd7, dan_cbfe59c9, dan_5d9d1ebc, dan_38ec1334: emopreben, CC0 - opengameart.org/content/pain-sounds-by-emopreben

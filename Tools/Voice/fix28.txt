@@ -1,0 +1,37 @@
+loaded PerthNet (Implicit) at step 250,000
+One. Two. Three. Four. Five. Six. 0 6 ['one', 'two', 'three', 'four', 'five', 'six'] have 6
+Seven. Eight. Nine. Ten. Eleven. Twelve. 0 6 ['seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'] have 12
+Twelve. Thirteen. Fourteen. Fifteen. Sixteen. Seventeen. 0 6 ['twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen'] have 17
+missing []
+Fourteen. Fifteen. |  14. 15.
+Sixteen. |  16.
+Seventeen. |  17.
+Fourteen. Fifteen. Sixteen. |  14. 15. 16.
+Fifteen. Sixteen. |  15 16
+One. |  One.
+Two. |  Choo!
+Three. |  THREE!
+Four. |  Four.
+Five. |  Five.
+Six. |  6.
+Seven. |  7.
+Eight. |  8.
+Nine. |  NINE!
+Ten. |  10.
+Eleven. |  11.
+Twelve. |  12.
+Thirteen. |  13.
+Fourteen. |  14.
+Fifteen. |  15.
+all of them:  1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17.
+krall Bed's made. If you want it. 0.00 |  Bed's made. If you want it.
+dan Danny, it's Tom. 0.00 |  Danny, it's Tom.
+dan It's done. 0.00 |  It's done.
+dan Tom? Tom... 0.50 |  Tom.
+boytom I've got him, Dad. 0.25 |  What's got him, Dad?
+emil Tomas! Hold your brother's hand! 0.20 |  Thomas, hold your brother's hand.
+ilse He's stopped counting. 0.00 |  He's stopped counting.
+emil_tape Hello, hole! Anybody home? 0.25 |  Hello, whole. Anybody home?
+boy Danny. 0.00 |  Danny.
+many:  7 voices
+many Danny |  Yeah!

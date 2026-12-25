@@ -1,0 +1,1 @@
+1|worn_metal_rack/worn_metal_rack.gltf|0|y|(0.00, 0.00, 0.00)||||RGBA(1.000, 1.000, 1.000, 1.000)|0.8

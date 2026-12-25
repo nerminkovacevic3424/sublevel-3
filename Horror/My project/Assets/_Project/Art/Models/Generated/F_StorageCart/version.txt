@@ -1,0 +1,1 @@
+1|industrial_storage_cart/industrial_storage_cart.gltf|0|y|(0.00, 0.00, 0.00)||||RGBA(1.000, 1.000, 1.000, 1.000)|0.8

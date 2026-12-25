@@ -1,0 +1,22 @@
+# Unity: made again when the project is opened
+/Horror/Library/
+/Horror/My project/Library/
+/Horror/Temp/
+/Horror/My project/Temp/
+/Horror/Logs/
+/Horror/My project/Logs/
+/Horror/UserSettings/
+/Horror/My project/UserSettings/
+/Horror/obj/
+/Horror/My project/obj/
+/Horror/.vs/
+/Horror/My project/.vs/
+/Horror/*.csproj
+/Horror/My project/*.csproj
+/Horror/*.slnx
+/Horror/My project/*.slnx
+# Finished games and programs
+/Builds/
+/Tools/Blender/
+*.blend1
+__pycache__/

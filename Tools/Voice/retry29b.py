@@ -1,0 +1,5 @@
+s=open('retry29.py',encoding='utf-8').read(); exec(s[:s.index("best('dan_5e1cf161'")])
+lastn=lambda k:(lambda r: np.concatenate([x for q in r[-k:] for x in (q,np.zeros(int(.22*sr)))][:-1]) if len(r)>k else None)
+best('dan_9a726787',"Danny, it's Tom.",["Danny, it's Tom."],.8,.135)
+best('x_echo_1a569457','Danny! Over here.',['Danny. Over here.'],.7,.135)
+best('x_echo_d447953a',"Please, don't leave me here.",["Please don't leave me here.","Don't leave me here."],.8,.135)

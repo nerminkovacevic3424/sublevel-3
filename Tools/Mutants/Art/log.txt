@@ -1,0 +1,23 @@
+ART rockface Planks037A Concrete034 Concrete048 ['Concrete034', 'Concrete034.meta', 'Concrete047A', 'Concrete047A.meta', 'Concrete048', 'Concrete048.meta', 'CorrugatedSteel007A', 'CorrugatedSteel007A.meta', 'DiamondPlate008A', 'DiamondPlate008A.meta', 'Metal063', 'Metal063.meta', 'Metal064', 'Metal0
+ART done
+ART rockface Planks037A Concrete034 Concrete048 ['Concrete034', 'Concrete034.meta', 'Concrete047A', 'Concrete047A.meta', 'Concrete048', 'Concrete048.meta', 'CorrugatedSteel007A', 'CorrugatedSteel007A.meta', 'DiamondPlate008A', 'DiamondPlate008A.meta', 'Metal063', 'Metal063.meta', 'Metal064', 'Metal0
+ART done
+ART rockface Planks037A Concrete034 Concrete048 ['Concrete034', 'Concrete034.meta', 'Concrete047A', 'Concrete047A.meta', 'Concrete048', 'Concrete048.meta', 'CorrugatedSteel007A', 'CorrugatedSteel007A.meta', 'DiamondPlate008A', 'DiamondPlate008A.meta', 'Metal063', 'Metal063.meta', 'Metal064', 'Metal0
+ART done
+ART rockface Planks037A Concrete034 Concrete048 ['Concrete034', 'Concrete034.meta', 'Concrete047A', 'Concrete047A.meta', 'Concrete048', 'Concrete048.meta', 'CorrugatedSteel007A', 'CorrugatedSteel007A.meta', 'DiamondPlate008A', 'DiamondPlate008A.meta', 'Metal063', 'Metal063.meta', 'Metal064', 'Metal0
+ART hand <Vector (-0.1663, -0.8190, 0.4381)> <Vector (0.6963, -0.7723, 0.1990)> <Vector (0.2780, -0.6180, 0.7711)> <Vector (0.4345, 0.1183, 0.4664)>
+ART done
+ART rockface Planks037A Concrete034 Concrete048 ['Concrete034', 'Concrete034.meta', 'Concrete047A', 'Concrete047A.meta', 'Concrete048', 'Concrete048.meta', 'CorrugatedSteel007A', 'CorrugatedSteel007A.meta', 'DiamondPlate008A', 'DiamondPlate008A.meta', 'Metal063', 'Metal063.meta', 'Metal064', 'Metal0
+ART done
+ART rockface Planks037A Concrete034 Concrete048 ['Concrete034', 'Concrete034.meta', 'Concrete047A', 'Concrete047A.meta', 'Concrete048', 'Concrete048.meta', 'CorrugatedSteel007A', 'CorrugatedSteel007A.meta', 'DiamondPlate008A', 'DiamondPlate008A.meta', 'Metal063', 'Metal063.meta', 'Metal064', 'Metal0
+ART done
+ART rockface Planks037A Concrete034 Concrete048 ['Concrete034', 'Concrete034.meta', 'Concrete047A', 'Concrete047A.meta', 'Concrete048', 'Concrete048.meta', 'CorrugatedSteel007A', 'CorrugatedSteel007A.meta', 'DiamondPlate008A', 'DiamondPlate008A.meta', 'Metal063', 'Metal063.meta', 'Metal064', 'Metal0
+ART done
+ART rockface Planks037A Concrete034 Concrete048 ['Concrete034', 'Concrete034.meta', 'Concrete047A', 'Concrete047A.meta', 'Concrete048', 'Concrete048.meta', 'CorrugatedSteel007A', 'CorrugatedSteel007A.meta', 'DiamondPlate008A', 'DiamondPlate008A.meta', 'Metal063', 'Metal063.meta', 'Metal064', 'Metal0
+ART tree pine -0.08306482434272766 9.872535705566406 <Vector (5.9005, 5.7596, 9.9556)>
+ART tree pine_dead -0.08306482434272766 9.69491958618164 <Vector (0.4246, 0.4777, 9.7780)>
+ART done
+
+real	4m11.347s
+user	0m1.773s
+sys	0m1.917s

@@ -1,0 +1,45 @@
+FORGE Revolver 0s pieces 13
+FORGE Revolver 0s joined 6690 faces
+D:\HorrorShooter\Tools\Weapons\forge.py:128: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('u'); m.use_nodes = True; nt = m.node_tree; N, Lk = nt.nodes, nt.links; N.clear()
+00:01.890  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+FORGE Revolver 11s colour
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+FORGE Revolver 23s metal, roughness
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+FORGE Revolver 35s relief
+D:\HorrorShooter\Tools\Weapons\forge.py:211: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  f = bpy.data.materials.new(NAME); f.use_nodes = True; nt = f.node_tree; b = nt.nodes['Principled BSDF']
+INFO Draco is available, use library at D:\HorrorShooter\Tools\Blender\blender-5.2.6-windows-x64\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at D:\HorrorShooter\Tools\Blender\blender-5.2.6-windows-x64\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+10:11:47 | INFO: Starting glTF 2.0 export
+10:11:47 | INFO: Extracting primitive: x.013
+10:11:47 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+10:11:47 | INFO: Primitives created: 1
+10:11:47 | INFO: Extracting primitive: x.014
+10:11:47 | INFO: Primitives created: 1
+10:11:47 | INFO: Extracting primitive: x.015
+10:11:47 | INFO: Primitives created: 1
+10:11:47 | INFO: Extracting primitive: x.016
+10:11:47 | INFO: Primitives created: 1
+10:11:47 | INFO: Finished glTF 2.0 export in 0.12692022323608398 s
+
+Info: Saved as "Revolver.blend"
+FORGE Revolver 37s saved 6690 faces
+D:\HorrorShooter\Tools\Weapons\forge.py:226: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  pts = [o.location + v.co for n, o in PARTS if n != 'Round' for v in o.data.vertices]; lo = V([min(p[i] for p in pts) for i in range(3)]); hi = V([max(p[i] for p in pts) for i in range(3)]); c = (lo + hi) / 2; L = max(hi - lo); gpu(sc, 48); W.use_nodes = True; W.node_tree.nodes['Background'].inputs[0].default_value = (.2, .22, .25, 1)
+00:46.281  render           | Saved: 'D:\HorrorShooter\Tools\Weapons\Out\Pictures\Revolver_new.png'
+FORGE Revolver 45s picture
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:37:47)
+
+Blender quit

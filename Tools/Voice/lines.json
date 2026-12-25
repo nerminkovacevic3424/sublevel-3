@@ -1,0 +1,1510 @@
+{
+    "lines": [
+        {
+            "file": "dan_6b61fda0",
+            "voice": "dan",
+            "text": "Tom? Tom! Oh my God, you're alive! Where are you?",
+            "mood": 1.0
+        },
+        {
+            "file": "tom_37696f5c",
+            "voice": "tom",
+            "text": "Danny.|Down.|Please.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_087b393c",
+            "voice": "dan",
+            "text": "I'm coming. You always came for me. I'm coming to get you.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "echo_6f8342a4",
+            "voice": "echo",
+            "text": "Tom? Tom! Oh my God, you're alive! Where are you?",
+            "mood": 1.0
+        },
+        {
+            "file": "echo_f7e44610",
+            "voice": "echo",
+            "text": "I'm coming. You always came for me. I'm coming to get you.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_d24b3181",
+            "voice": "dan",
+            "text": "The mine. There was a light. A blue light, under the ground.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_b34ba0a4",
+            "voice": "dan",
+            "text": "I should be dead. I don't... I don't have a scratch.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_b2bd40b5",
+            "voice": "dan",
+            "text": "There are lamps between the trees. Somebody must have put them there.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_8ac57f8e",
+            "voice": "dan",
+            "text": "Something's moving. That's not a deer. That is not a deer.",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "dan_7e62eb35",
+            "voice": "dan",
+            "text": "Police. Thank God, the police. Hello?",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_187d7df1",
+            "voice": "dan",
+            "text": "No. No, no, no. They're dead. They're all dead.",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "dan_106a53aa",
+            "voice": "dan",
+            "text": "One of them still has his gun. I've never fired a gun in my life.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_8101f8fe",
+            "voice": "tom",
+            "text": "Danny.|The key.|In the hut.|By the gate.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_57f32b41",
+            "voice": "dan",
+            "text": "Tom, there are dead people up here. What happened to them?",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "tom_193c59c8",
+            "voice": "tom",
+            "text": "Please, Danny.",
+            "mood": 0.5
+        },
+        {
+            "file": "echo_9b3b29f5",
+            "voice": "echo",
+            "text": "Tom, there are dead people up here. What happened to them?",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "dan_05ab7a5f",
+            "voice": "dan",
+            "text": "The guard's hut. By the gate. All right.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_a979bcce",
+            "voice": "dan",
+            "text": "He answered in the soldier's voice. That was the soldier's own voice!",
+            "mood": 1.0499999523162842
+        },
+        {
+            "file": "army_d324cab0",
+            "voice": "army",
+            "text": "Attention. This is a military cordon. Nobody leaves the forest. Turn back, or you will be shot.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_17b7975c",
+            "voice": "dan",
+            "text": "They're not here to help anybody. They're here to keep us in.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_f7974b45",
+            "voice": "tom",
+            "text": "Good.|Take the cage.|Down.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_7d292e4b",
+            "voice": "dan",
+            "text": "How badly are you hurt? Tom, can you walk?",
+            "mood": 0.8500000238418579
+        },
+        {
+            "file": "echo_369f43c7",
+            "voice": "echo",
+            "text": "How badly are you hurt? Tom, can you walk?",
+            "mood": 0.8500000238418579
+        },
+        {
+            "file": "dan_a2e9c4ac",
+            "voice": "dan",
+            "text": "Eleven years I've walked through this gate. I never once saw it this dark.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_0f9488d4",
+            "voice": "dan",
+            "text": "Okay. Okay. Just the cage, Dan. You've done it a thousand times.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_45ab6f67",
+            "voice": "dan",
+            "text": "Something got on. I felt the cage drop.",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "dan_55680bc5",
+            "voice": "dan",
+            "text": "No. No, why did it stop? Why did it stop? Tom!",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "tom_d9f01d61",
+            "voice": "tom",
+            "text": "Danny.|Listen.|The keycard.|The storeroom.|On your left.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_b627a1ec",
+            "voice": "dan",
+            "text": "The power's gone. It won't go back up. I can't get back up, Tom!",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "tom_e2bdd75c",
+            "voice": "tom",
+            "text": "The only way out is|down.",
+            "mood": 0.5
+        },
+        {
+            "file": "echo_40394660",
+            "voice": "echo",
+            "text": "The power's gone. It won't go back up. I can't get back up, Tom!",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "dan_64bbd70f",
+            "voice": "dan",
+            "text": "Ilya. Ruth. Vera. And Tom. He never could make a bed.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_a68b712e",
+            "voice": "tom",
+            "text": "Good.|The office.|By the cage.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_84bd17b3",
+            "voice": "dan",
+            "text": "It's gone. It just... put its head down, and went.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_457749dc",
+            "voice": "dan",
+            "text": "It wasn't looking for me. It was waiting for somebody to answer.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_80b9f13f",
+            "voice": "tom",
+            "text": "The generator.|On your left.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_c3882f83",
+            "voice": "dan",
+            "text": "How do you know the power is out up here?",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "echo_b368ee3f",
+            "voice": "echo",
+            "text": "How do you know the power is out up here?",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_23622c72",
+            "voice": "tom",
+            "text": "I can hear you.|The office.|Keep going.",
+            "mood": 0.5
+        },
+        {
+            "file": "tom_95dcf51a",
+            "voice": "tom",
+            "text": "Good.|Take the lift.|Down.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_07fc9c44",
+            "voice": "dan",
+            "text": "Tom. What did we use to call the old dog?",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_6952210b",
+            "voice": "tom",
+            "text": "Danny.|Take the lift.",
+            "mood": 0.5
+        },
+        {
+            "file": "echo_ecd7cde0",
+            "voice": "echo",
+            "text": "Tom. What did we use to call the old dog?",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_1111d8ed",
+            "voice": "dan",
+            "text": "He didn't laugh. Tom always laughs about the dog.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_73015529",
+            "voice": "tom",
+            "text": "The shutter.|Three fuses.|Keep going.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_c28003c4",
+            "voice": "dan",
+            "text": "It's freezing. You told Mom you were fixing pumps. What is this place?",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "echo_980a4548",
+            "voice": "echo",
+            "text": "It's freezing. You told Mom you were fixing pumps. What is this place?",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_7d490983",
+            "voice": "dan",
+            "text": "The drawers have names on them. Not numbers. Vera. Ilya. Ruth.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_0856a519",
+            "voice": "dan",
+            "text": "That's your whole shift, Tom.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_bf9ced20",
+            "voice": "dan",
+            "text": "They knew. They knew what these things were, and they wrote it down like a shopping list.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "tom_5f394f3b",
+            "voice": "tom",
+            "text": "Good.|The breakers.|All of them.",
+            "mood": 0.5
+        },
+        {
+            "file": "tom_b1a51a2d",
+            "voice": "tom",
+            "text": "Put your hand on it.|Please.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_7369fcc3",
+            "voice": "dan",
+            "text": "What is it? Tom, what does it open?",
+            "mood": 0.75
+        },
+        {
+            "file": "tom_61b6b3be",
+            "voice": "tom",
+            "text": "Down.|Please, Danny.",
+            "mood": 0.5
+        },
+        {
+            "file": "echo_1c649fbf",
+            "voice": "echo",
+            "text": "What is it? Tom, what does it open?",
+            "mood": 0.75
+        },
+        {
+            "file": "dan_df04385d",
+            "voice": "dan",
+            "text": "That was my voice. That was me, behind me. Before I said it.",
+            "mood": 1.0
+        },
+        {
+            "file": "tom_84cc2a23",
+            "voice": "tom",
+            "text": "Don't touch the water.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_337d25a4",
+            "voice": "dan",
+            "text": "He answers before I finish asking. As if he already knows how I end a sentence.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_3cf20236",
+            "voice": "dan",
+            "text": "If somebody answers you in my voice, it isn't me.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_534ab9f3",
+            "voice": "dan",
+            "text": "Oh no. Oh no, no. Tom?",
+            "mood": 1.0
+        },
+        {
+            "file": "tom_6d23a601",
+            "voice": "tom",
+            "text": "Little brother.|Keep going.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_c2816f51",
+            "voice": "dan",
+            "text": "What was the dog called? Tom. Tell me what the dog was called.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "core_1df5111f",
+            "voice": "core",
+            "text": "What was the dog called. What was the dog called, Danny.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_86130d95",
+            "voice": "dan",
+            "text": "It learns words. That's all he ever was. Words it kept.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "echo_47c80255",
+            "voice": "echo",
+            "text": "What was the dog called? Tom. Tell me what the dog was called.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_bc6024f5",
+            "voice": "dan",
+            "text": "He was holding my hand. Tom was holding my hand, and he let go.",
+            "mood": 0.8500000238418579
+        },
+        {
+            "file": "tom_5a70babd",
+            "voice": "tom",
+            "text": "Come down.|To me.|Little brother.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_8b9ad603",
+            "voice": "dan",
+            "text": "You're not my brother.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_f5c4cadd",
+            "voice": "dan",
+            "text": "But the real one is down there somewhere. He always came for me. So I'm going.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_58a34b5b",
+            "voice": "dan",
+            "text": "So that's the reactor.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "core_43f40b01",
+            "voice": "core",
+            "text": "Look at me.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_b092d778",
+            "voice": "dan",
+            "text": "Don't look at it. Don't look at it.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_eb300073",
+            "voice": "tom",
+            "text": "I'm scared.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_69fd97ae",
+            "voice": "dan",
+            "text": "That's me. I said that. I said that hours ago.",
+            "mood": 1.0
+        },
+        {
+            "file": "dan_7a808e6d",
+            "voice": "dan",
+            "text": "Three bolts between me and that door. Tom's behind it.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_c772ff12",
+            "voice": "dan",
+            "text": "The key he took out of his own hand. It's still warm.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_2bdd151e",
+            "voice": "dan",
+            "text": "What did I do? Tom, what did I just do?",
+            "mood": 1.0499999523162842
+        },
+        {
+            "file": "dan_a267de3d",
+            "voice": "dan",
+            "text": "The elevator. South wing. Now.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "core_6f56b8ce",
+            "voice": "core",
+            "text": "Wait for me, Danny. We are the same now.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_d5091664",
+            "voice": "dan",
+            "text": "Shut up! Shut up, shut up!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "core_9f00ba5d",
+            "voice": "core",
+            "text": "Danny. Danny. Danny. Danny.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_db22110e",
+            "voice": "dan",
+            "text": "Don't look back. Just run. Run!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_a8abc54c",
+            "voice": "dan",
+            "text": "Oh God. Oh God, it's seen me!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_f5dd381b",
+            "voice": "dan",
+            "text": "No, no, no! Stay away from me!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_caa2d74c",
+            "voice": "dan",
+            "text": "It's coming. It's coming!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_6344c51f",
+            "voice": "dan",
+            "text": "Leave me alone! Please!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_e9865924",
+            "voice": "dan",
+            "text": "Run. Run, run, run!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_cf16cfcc",
+            "voice": "dan",
+            "text": "What are you? What are you?!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_b7bb99fb",
+            "voice": "dan",
+            "text": "I'm bleeding. Oh God, there's so much blood.",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "dan_05cce08a",
+            "voice": "dan",
+            "text": "I don't want to die down here. Please.",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "dan_5475730b",
+            "voice": "dan",
+            "text": "It hurts. It hurts!",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "dan_eb52d2f4",
+            "voice": "dan",
+            "text": "I can't. I can't take any more.",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "dan_add1454e",
+            "voice": "dan",
+            "text": "Is it gone? Please be gone.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_1eba5190",
+            "voice": "dan",
+            "text": "Breathe. Just breathe, Dan.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_221f2e5a",
+            "voice": "dan",
+            "text": "Okay. Okay. I'm still here.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_2194551b",
+            "voice": "dan",
+            "text": "Don't come back. Please don't come back.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_31565467",
+            "voice": "dan",
+            "text": "My hands won't stop shaking.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_10e39acb",
+            "voice": "dan",
+            "text": "Ah!",
+            "mood": 1.399999976158142
+        },
+        {
+            "file": "dan_830e5cd7",
+            "voice": "dan",
+            "text": "Aagh!",
+            "mood": 1.399999976158142
+        },
+        {
+            "file": "dan_cbfe59c9",
+            "voice": "dan",
+            "text": "Ngh! Ah!",
+            "mood": 1.399999976158142
+        },
+        {
+            "file": "dan_5d9d1ebc",
+            "voice": "dan",
+            "text": "Oh! Ow!",
+            "mood": 1.399999976158142
+        },
+        {
+            "file": "dan_38ec1334",
+            "voice": "dan",
+            "text": "Aah, God!",
+            "mood": 1.399999976158142
+        },
+        {
+            "file": "dan_bd416a62",
+            "voice": "dan",
+            "text": "My gun. He took my gun. He took everything.",
+            "mood": 1.0
+        },
+        {
+            "file": "dan_417e93aa",
+            "voice": "dan",
+            "text": "There is no floor between four and five. There never was. So where am I?",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_dde0cb05",
+            "voice": "dan",
+            "text": "That's my name. It says nineteen eighty-seven. I was four.",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "dan_e0226657",
+            "voice": "dan",
+            "text": "Tom? How did you know what I was reading?",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_00d1a994",
+            "voice": "dan",
+            "text": "Quiet. Quiet. Just don't let him hear you.",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "dan_bd4f0b22",
+            "voice": "dan",
+            "text": "Keys. As long as I can hear the keys, I know where he is.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_8fa845ea",
+            "voice": "dan",
+            "text": "These were people. They kept people here.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_878ab6a1",
+            "voice": "dan",
+            "text": "Okay. Lights. That was too loud. That was much too loud!",
+            "mood": 1.0499999523162842
+        },
+        {
+            "file": "dan_76e2aa04",
+            "voice": "dan",
+            "text": "It smells like bleach. And something under the bleach.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_5cc5b5fd",
+            "voice": "dan",
+            "text": "Chairs. They sat here and they watched.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_bc8d26a7",
+            "voice": "dan",
+            "text": "The office. If there's a way out of here, it's in there.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_dc808509",
+            "voice": "dan",
+            "text": "Four years old. That's... no. No, that's not me.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_435ebd87",
+            "voice": "dan",
+            "text": "I remember the dark. I remember somebody singing.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "dan_d773a324",
+            "voice": "dan",
+            "text": "I'm through. I'm through. Oh God, my heart.",
+            "mood": 1.0
+        },
+        {
+            "file": "dan_8fb2db1f",
+            "voice": "dan",
+            "text": "He's in the lift. He's been in the lift the whole time!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_0e57ce3a",
+            "voice": "dan",
+            "text": "There you are. Come here. Come here.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_3218a1c7",
+            "voice": "dan",
+            "text": "Bullets won't stop him. But they make me feel better.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tom_6246f28e",
+            "voice": "tom",
+            "text": "Danny.|I can hear you.|Come down.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_d8417329",
+            "voice": "dan",
+            "text": "There's no battery in it. There's nothing in it. It never needed the radio.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_37410514",
+            "voice": "dan",
+            "text": "I can't see my own hands.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "core_956f4136",
+            "voice": "core",
+            "text": "You remember this place.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_5e1cf161",
+            "voice": "dan",
+            "text": "Get out of my head!",
+            "mood": 1.149999976158142
+        },
+        {
+            "file": "dan_8811abb6",
+            "voice": "dan",
+            "text": "Okay. I can see. I can see, and I wish I couldn't.",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "dan_f2024555",
+            "voice": "dan",
+            "text": "Dad worked down here. He never talked about it. Not once.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_9f57dac0",
+            "voice": "dan",
+            "text": "This is it. This is where they broke through.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "core_15e744e3",
+            "voice": "core",
+            "text": "You put your hand here.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_002cfcd6",
+            "voice": "dan",
+            "text": "I know. I know I did.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_0b7ed896",
+            "voice": "dan",
+            "text": "He told it his name. I told it my name.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_1811e150",
+            "voice": "dan",
+            "text": "That's Dad's name. He signed it. He sold me.",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "dan_513bf81b",
+            "voice": "dan",
+            "text": "Every morning for eleven years I thought I had been lucky to get this job.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "dan_f52e777c",
+            "voice": "dan",
+            "text": "That door won't hold. Come on, the bell. Where's the bell?",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "dan_235a2aee",
+            "voice": "dan",
+            "text": "Keys. No. No, not him. Not down here!",
+            "mood": 1.2000000476837158
+        },
+        {
+            "file": "dan_ac4cfe14",
+            "voice": "dan",
+            "text": "The gap in the tunnel. He can't follow me through the gap.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "hale_4eabf43b",
+            "voice": "hale",
+            "text": "Sixteen patients tonight. Krall says seventeen. He has made up the empty bed again, and I have stopped correcting him.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "hale_40cb6ea0",
+            "voice": "hale",
+            "text": "The ones who listened hear better than any instrument I own. The ones who looked can't move while you watch them.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "hale_7bc68b73",
+            "voice": "hale",
+            "text": "It changes people by the way they met it.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "hale_6bf46231",
+            "voice": "hale",
+            "text": "It can't invent. It took me years to see that. It has never once said a word that somebody hadn't said to it first.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "hale_2b2b7794",
+            "voice": "hale",
+            "text": "It cuts them up, and it puts them in a new order. That's why nobody may answer the pumps.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "hale_b5f240eb",
+            "voice": "hale",
+            "text": "Every word you give it is a word it can call you with.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "hale_7688aaa0",
+            "voice": "hale",
+            "text": "I examined the boy in 1987, and I signed him fit to go home. I knew that he wasn't.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "hale_ec482061",
+            "voice": "hale",
+            "text": "He was the only person who ever told it his name.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "hale_a605e57e",
+            "voice": "hale",
+            "text": "I don't think it wants to hurt anyone. I think it wants somebody to answer. I'm not sure that it knows the difference.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "army_5ed1e0d5",
+            "voice": "army",
+            "text": "All rescue teams, this is Harrow control. Do not go down. Repeat, do not go down. The survivors in the mine are not survivors.",
+            "mood": 0.5
+        },
+        {
+            "file": "ilse_tape_d03c5059",
+            "voice": "ilse_tape",
+            "text": "Harrow, nineteen eighty-seven. The microphone is going down.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "peter_tape_89c06fa4",
+            "voice": "peter_tape",
+            "text": "Say something nice to it, Emil.",
+            "mood": 0.5
+        },
+        {
+            "file": "emil_tape_bb602b6d",
+            "voice": "emil_tape",
+            "text": "Hello, hole! Anybody home?",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "miner_tape_7f5f3f49",
+            "voice": "miner_tape",
+            "text": "Ask it if it wants a cigarette!",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "peter_tape_218c9e9c",
+            "voice": "peter_tape",
+            "text": "Don't. What if it says yes?",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "ilse_tape_26bac5be",
+            "voice": "ilse_tape",
+            "text": "Quiet, please. We're recording.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "emil_tape_b7505683",
+            "voice": "emil_tape",
+            "text": "Anybody home?|Hello, hole!|Anybody home?",
+            "mood": 0.5
+        },
+        {
+            "file": "ilse_tape_cefe5a1d",
+            "voice": "ilse_tape",
+            "text": "Quiet, please.|We're recording.|Quiet, please.",
+            "mood": 0.5
+        },
+        {
+            "file": "peter_tape_a1e1ad15",
+            "voice": "peter_tape",
+            "text": "It says yes.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_cb9ccd21",
+            "voice": "dan",
+            "text": "Where... where am I? Oh God. My head.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "tom_f6f125f0",
+            "voice": "tom",
+            "text": "Danny.|It's Tom.|I'm on Six.|I can't get out.|The only way out is|down.|Come down to me.|Please.",
+            "mood": 0.5
+        },
+        {
+            "file": "soldier_fda42e1e",
+            "voice": "soldier",
+            "text": "Stop! Hands where I can see them! What's your name?",
+            "mood": 1.0
+        },
+        {
+            "file": "soldier_a53b78a4",
+            "voice": "soldier",
+            "text": "What's your name? What's your name?",
+            "mood": 0.5
+        },
+        {
+            "file": "medic_34614f96",
+            "voice": "medic",
+            "text": "Miller? Hey. Miller. What is that you're singing?",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_e95b426e",
+            "voice": "dan",
+            "text": "Don't move. Don't breathe.",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "listener_a1b3810e",
+            "voice": "listener",
+            "text": "Night shift, go ahead.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_6142db8a",
+            "voice": "krall",
+            "text": "Fourteen. Fifteen.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_ab5427db",
+            "voice": "krall",
+            "text": "Sixteen.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "ilse_dcef4429",
+            "voice": "ilse",
+            "text": "Josef. Please. We're tired.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "krall_0136f014",
+            "voice": "krall",
+            "text": "Seventeen.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "dan_7c097024",
+            "voice": "dan",
+            "text": "What... what is this? Whose blanket is this?",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "dan_2f8fc5bd",
+            "voice": "dan",
+            "text": "Varga, D. Admitted...",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "tom_645066ed",
+            "voice": "tom",
+            "text": "Don't read that, Danny.",
+            "mood": 0.5
+        },
+        {
+            "file": "ilse_17fc59c4",
+            "voice": "ilse",
+            "text": "Hide. He only wants to put you to bed. He doesn't know what his hands do.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "dan_1350bf82",
+            "voice": "dan",
+            "text": "You're alive. Are you a doctor? Please, my brother's down there, he's on the radio. Tom, I found somebody!",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "dan_6f90ccca",
+            "voice": "dan",
+            "text": "My brother. Listen. He's right here.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "tom_b2c26d7c",
+            "voice": "tom",
+            "text": "Danny.|Come down.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_49838ae4",
+            "voice": "dan",
+            "text": "There's no battery. It's... it's just dust. It's green.",
+            "mood": 0.949999988079071
+        },
+        {
+            "file": "tom_2b01635b",
+            "voice": "tom",
+            "text": "Danny.|Danny.|Come down to me.|Please.",
+            "mood": 0.5
+        },
+        {
+            "file": "krall_d5933c23",
+            "voice": "krall",
+            "text": "There, now. There, now.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_99104325",
+            "voice": "krall",
+            "text": "Seventeen. That's all of you. Lights out.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "ilse_bdafaeb7",
+            "voice": "ilse",
+            "text": "He won't be so careful the next time.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "echo_23f88012",
+            "voice": "echo",
+            "text": "It's done.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "dan_af28f02e",
+            "voice": "dan",
+            "text": "It's done.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "emil_140b9140",
+            "voice": "emil",
+            "text": "Tomas! Hold your brother's hand!",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "boytom_bc8d344b",
+            "voice": "boytom",
+            "text": "I've got him, Dad.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "boytom_2b0b8313",
+            "voice": "boytom",
+            "text": "Wow. Dad! Dad, look at the drill!",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "many_38576ca5",
+            "voice": "many",
+            "text": "What is your name?",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "boy_736fb5b5",
+            "voice": "boy",
+            "text": "Danny.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "many_8588bbdc",
+            "voice": "many",
+            "text": "Danny.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "dan_60629d48",
+            "voice": "dan",
+            "text": "No. No, no. There's nowhere left.",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "krall_142c1dbe",
+            "voice": "krall",
+            "text": "Fourteen. Fifteen. Sixteen.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "ilse_d78b15a1",
+            "voice": "ilse",
+            "text": "Fourteen. Twelve. Nine.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "krall_db13b677",
+            "voice": "krall",
+            "text": "Sixteen. No. Twelve... Which one was I on?",
+            "mood": 0.5
+        },
+        {
+            "file": "ilse_cdbcc05b",
+            "voice": "ilse",
+            "text": "Three. Seventeen. One.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "krall_297d8991",
+            "voice": "krall",
+            "text": "There was a door. I was holding a door. I can't... which door was I holding?",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "krall_262e45b8",
+            "voice": "krall",
+            "text": "Bed's made. If you want it.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "ilse_761cbe33",
+            "voice": "ilse",
+            "text": "Go. Go, little one.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_806917fe",
+            "voice": "dan",
+            "text": "Tom? Tom...",
+            "mood": 1.0
+        },
+        {
+            "file": "dan_c6243a5e",
+            "voice": "dan",
+            "text": "You're cold. You've been here for days. Oh, Tom. You've been here the whole time.",
+            "mood": 1.0
+        },
+        {
+            "file": "dan_9a726787",
+            "voice": "dan",
+            "text": "Danny, it's Tom.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "letter_82427d75",
+            "voice": "letter",
+            "text": "Danny, it's Tom. I'm on Six and the door is locked from my side. I can't get out, and I'm not going to try.",
+            "mood": 0.5
+        },
+        {
+            "file": "letter_38d3c33d",
+            "voice": "letter",
+            "text": "Don't come down. I got you out once already. You won't remember. You were humming the whole way up.",
+            "mood": 0.5
+        },
+        {
+            "file": "letter_9c1eca14",
+            "voice": "letter",
+            "text": "If you hear me calling, it isn't me. It only has the words we gave it, and I'm saying these out loud because it's quiet down here and I'm scared.",
+            "mood": 0.5
+        },
+        {
+            "file": "letter_bbddf4b0",
+            "voice": "letter",
+            "text": "So listen. The only way out is up. Down is what it wants. Please. Don't come back to me.",
+            "mood": 0.5
+        },
+        {
+            "file": "letter_33e85791",
+            "voice": "letter",
+            "text": "I let go of your hand once. I didn't this time. Go home, Danny.",
+            "mood": 0.5
+        },
+        {
+            "file": "tom_5659d746",
+            "voice": "tom",
+            "text": "Danny.|The door|is locked.|I can't get out.|Your hand.|Please.|I'm scared.|Come back to me.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_b096f623",
+            "voice": "dan",
+            "text": "I'm sorry, Tom. I'm so sorry.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "medic_af221229",
+            "voice": "medic",
+            "text": "We've got a live one! Sir? Sir, can you hear me? You're all right. You're out.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "medic_6cbd9402",
+            "voice": "medic",
+            "text": "Was there anyone with you down there?",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "tomclear_91426b6a",
+            "voice": "tomclear",
+            "text": "Where's my brother?",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "interviewer_50f03b8e",
+            "voice": "interviewer",
+            "text": "Interview with the survivor of Harrow, Daniel Varga. First session. Mister Varga, can you tell me what happened?",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "interviewer_37e98cac",
+            "voice": "interviewer",
+            "text": "Can you tell me your name, at least?",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "interviewer_db52c04a",
+            "voice": "interviewer",
+            "text": "An hour. All right. It's late, and we're both tired.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "interviewer_a51f6766",
+            "voice": "interviewer",
+            "text": "I'm sorry. I never introduced myself. My name is Claire.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "dan_dce6ab87",
+            "voice": "dan",
+            "text": "I can't open it, Tom. And I can't go home. If I go, it only calls somebody else.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "dan_b2cb2136",
+            "voice": "dan",
+            "text": "There's one place it can't use me.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "krall_967adf76",
+            "voice": "krall",
+            "text": "Fifteen. Sixteen.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "ilse_21736853",
+            "voice": "ilse",
+            "text": "He's stopped counting.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "army_f358edfe",
+            "voice": "army",
+            "text": "Harrow control, say again? Say again? All channels are... quiet. It's gone quiet.",
+            "mood": 0.5
+        },
+        {
+            "file": "dan_8273daae",
+            "voice": "dan",
+            "text": "I'll look after the dog.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "krall_49a3d947",
+            "voice": "krall",
+            "text": "One.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_c1c990e9",
+            "voice": "krall",
+            "text": "Two.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_bf1ffe8b",
+            "voice": "krall",
+            "text": "Three.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_57e9f89d",
+            "voice": "krall",
+            "text": "Four.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_1eaa172d",
+            "voice": "krall",
+            "text": "Five.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_52f4f29b",
+            "voice": "krall",
+            "text": "Six.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_5d05f2dc",
+            "voice": "krall",
+            "text": "Seven.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_3565069e",
+            "voice": "krall",
+            "text": "Eight.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_85c2224d",
+            "voice": "krall",
+            "text": "Nine.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_46a4ccf2",
+            "voice": "krall",
+            "text": "Ten.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_ec21a7de",
+            "voice": "krall",
+            "text": "Eleven.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_18b994e2",
+            "voice": "krall",
+            "text": "Twelve.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_40da26f4",
+            "voice": "krall",
+            "text": "Thirteen.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_b54deb09",
+            "voice": "krall",
+            "text": "Fourteen.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "krall_8b7bf258",
+            "voice": "krall",
+            "text": "Fifteen.",
+            "mood": 0.4000000059604645
+        },
+        {
+            "file": "ilse_1957a05b",
+            "voice": "ilse",
+            "text": "Behind the curtain. Quick.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "ilse_1f7a6eb3",
+            "voice": "ilse",
+            "text": "Don't run. He hates it when somebody runs.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "ilse_c0c59b82",
+            "voice": "ilse",
+            "text": "Quiet, please. He's listening.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "ilse_fc5a5eff",
+            "voice": "ilse",
+            "text": "He isn't angry. He's only tired. Like us.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "ilse_be7e5fd8",
+            "voice": "ilse",
+            "text": "Get into the locker, little one. Hold your breath.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "peter_05dc797c",
+            "voice": "peter",
+            "text": "Concrete. For God's sake. Fill it up with concrete.",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "peter_82fa774d",
+            "voice": "peter",
+            "text": "Is the shaft still open? Tell me they closed it!",
+            "mood": 0.8999999761581421
+        },
+        {
+            "file": "peter_717e42ab",
+            "voice": "peter",
+            "text": "It's so warm in here. Pour it in. All of it.",
+            "mood": 0.800000011920929
+        },
+        {
+            "file": "ana_84d09b29",
+            "voice": "ana",
+            "text": "Four. One. Seven. That's how many answer.",
+            "mood": 0.5
+        },
+        {
+            "file": "ana_a238eed0",
+            "voice": "ana",
+            "text": "The driver sleeps by the mirror. Then the four of us. The nurse has the last bed.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "ana_341cca6c",
+            "voice": "ana",
+            "text": "The doctor's door opens when the charts are right.",
+            "mood": 0.6000000238418579
+        },
+        {
+            "file": "marko_4f109886",
+            "voice": "marko",
+            "text": "He's here! Josef, he's right here!",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "marko_0241fb17",
+            "voice": "marko",
+            "text": "There! By the wall! There he is!",
+            "mood": 1.100000023841858
+        },
+        {
+            "file": "marko_dc75316d",
+            "voice": "marko",
+            "text": "I answered it. I only said hello. He's there, Josef! There!",
+            "mood": 1.0
+        },
+        {
+            "file": "echo_bd62968d",
+            "voice": "echo",
+            "text": "Hello? Is somebody there?",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "echo_412d54b8",
+            "voice": "echo",
+            "text": "Tom? I'm in here.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "echo_1a569457",
+            "voice": "echo",
+            "text": "Danny. Over here.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "echo_4caea6eb",
+            "voice": "echo",
+            "text": "I'm so tired. Can you help me?",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "echo_d447953a",
+            "voice": "echo",
+            "text": "Don't leave me here.",
+            "mood": 0.699999988079071
+        },
+        {
+            "file": "echo_5e8b42fd",
+            "voice": "echo",
+            "text": "Where... where am I? Oh God. My head.",
+            "mood": 0.800000011920929
+        }
+    ]
+}

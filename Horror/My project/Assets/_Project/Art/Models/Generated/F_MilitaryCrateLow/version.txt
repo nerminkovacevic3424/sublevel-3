@@ -1,0 +1,1 @@
+1|old_military_crate/old_military_crate.gltf|0|y|(0.00, 0.00, 0.00)||||RGBA(1.000, 1.000, 1.000, 1.000)|0.8

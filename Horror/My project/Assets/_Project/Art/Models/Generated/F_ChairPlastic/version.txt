@@ -1,0 +1,1 @@
+1|plastic_monobloc_chair_01/plastic_monobloc_chair_01.gltf|0|y|(0.00, 0.00, 0.00)||||RGBA(1.000, 1.000, 1.000, 1.000)|0.8

@@ -1,0 +1,25 @@
+16:16:17 | INFO: Data are loaded, start creating Blender stuff
+16:16:17 | INFO: Blender create Mesh node 0
+16:16:17 | INFO: glTF import finished in 0.14s
+MUT 10s flesh 970 balls, 52596 tris -> 9500
+MUT 20s joined 20720 verts 36357 tris
+00:20.703  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Info: Baking map saved to internal image, save it externally or pack it
+MUT 30s baked DIFFUSE
+Info: Baking map saved to internal image, save it externally or pack it
+MUT 42s baked ROUGHNESS
+Info: Baking map saved to internal image, save it externally or pack it
+MUT 50s baked AO
+Info: Baking map saved to internal image, save it externally or pack it
+MUT 53s baked EMIT
+Info: Baking map saved to internal image, save it externally or pack it
+MUT 62s baked NORMAL
+Info: Saved as "MutantCrawler.blend"
+
+FBX export starting... 'D:/HorrorShooter/Tools/Mutants/Out/Crawler/MutantCrawler.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.3198 sec.
+MUT 68s done
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:37:47)
+
+Blender quit

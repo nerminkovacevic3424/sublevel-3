@@ -1,0 +1,27 @@
+10:24:08 | INFO: Data are loaded, start creating Blender stuff
+10:24:08 | INFO: Blender create Mesh node 0
+10:24:08 | INFO: glTF import finished in 0.09s
+Info: Removed 938 vertices
+Info: Removed 651 vertices
+SKIN Arms 0s shape [27488, 12028]
+00:00.969  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+D:\HorrorShooter\Tools\Player\skin.py:106: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new('b'); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); out = nt.nodes.new('ShaderNodeOutputMaterial'); nt.links.new(build(nt), out.inputs[0]); im = bpy.data.images.new('i', px, px, alpha=True, float_buffer=flt); im.colorspace_settings.name = 'Non-Color'; im.generated_color = (0, 0, 0, 0)
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+SKIN Arms 6s maps 0 2055322
+Info: Baking map saved to internal image, save it externally or pack it
+SKIN Arms 31s pictures skin
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+SKIN Arms 37s maps 1 2668267
+Info: Baking map saved to internal image, save it externally or pack it
+SKIN Arms 52s pictures jacket
+SKIN Arms 52s saved [27488, 24056] 18992 KB
+Blender 5.2.6 LTS (hash 7ff2de0bb2c1 built 2026-12-15 01:37:47)
+
+Blender quit

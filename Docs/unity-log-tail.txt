@@ -1,0 +1,68 @@
+﻿Log: C:\Users\User\AppData\Local\Unity\Editor\Editor.log  (last write: 12/21/2026 15:44:23)
+PROC 41684: "C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe" -createproject "C:\Users\User\Desktop\HorrorShooter\Horror\My project" -cloneFromTemplate "C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data/Resource
+PROC 39152: "C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe" "-adb2" "-batchMode" "-noUpm" "-name" "AssetImportWorkerHW0" "-projectPath" "C:/Users/User/Desktop/HorrorShooter/Horror/My project" "-logFile" "Logs/AssetIm
+PROC 3900: "C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe" "-adb2" "-batchMode" "-noUpm" "-name" "AssetImportWorkerHW2" "-projectPath" "C:/Users/User/Desktop/HorrorShooter/Horror/My project" "-logFile" "Logs/AssetIm
+PROC 9004: "C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe" "-adb2" "-batchMode" "-noUpm" "-name" "AssetImportWorkerHW4" "-projectPath" "C:/Users/User/Desktop/HorrorShooter/Horror/My project" "-logFile" "Logs/AssetIm
+PROC 42996: "C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe" "-adb2" "-batchMode" "-noUpm" "-name" "AssetImportWorkerHW5" "-projectPath" "C:/Users/User/Desktop/HorrorShooter/Horror/My project" "-logFile" "Logs/AssetIm
+---- matches ----
+---- tail ----
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe
+-createproject
+C:\Users\User\Desktop\HorrorShooter\Horror\My project
+-cloneFromTemplate
+C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data/Resources/PackageManager/ProjectTemplates\com.unity.template.urp-blank-17.3.2.tgz
+-cloudOrganization
+6872934662509
+-cloudProject
+eba0273d-3a98-449d-bb9c-60dfabcfe9db
+-cloudEnvironment
+production
+-useHub
+-hubIPC
+-hubSessionId
+ad752f20-6ba7-4a7c-8478-83d54bb66eb8
+-accessToken
+(hidden)
+C:/Users/User/Desktop/HorrorShooter/Horror/My project
+*********************************
+Logs moved to project-relative Editor.log file, and subsequent logs will only be written to this file. See:
+C:/Users/User/Desktop/HorrorShooter/Horror/My project/Logs/Editor.log[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
