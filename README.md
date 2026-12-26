@@ -19,5 +19,3 @@ First-person survival horror game. Unity 6000.7.1f1, URP.
 - `MixamoDownloads` - original model downloads
 - `Redesign` - the separate "SUBLEVEL 3 GPT" edition
 
-Keep this repository private: some models may be used in a game but not passed on as separate files.
-Company name `DefaultCompany` and product name `Sublevel 3` must stay the same, or old saves are lost.
